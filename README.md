@@ -10,7 +10,7 @@ Projeto de análise de dados de ponta a ponta: **tratamento em Python (Google Co
 
 ## Rentabilidade e eficiência
 
-![Rentabilidade e eficiência]("C:\Users\Marce\OneDrive\Pictures\rentabilidade.png")
+![Rentabilidade e eficiência](C:\Users\Marce\OneDrive\Pictures\rentabilidade.png)
 
 ## Balanço e endividamento
 

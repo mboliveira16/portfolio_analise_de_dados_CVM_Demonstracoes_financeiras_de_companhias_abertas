@@ -10,23 +10,23 @@ Projeto de análise de dados de ponta a ponta: **tratamento em Python (Google Co
 
 ## Rentabilidade e eficiência
 
-![Rentabilidade e eficiência](C:\Users\Marce\OneDrive\Pictures\rentabilidade.png)
+![Rentabilidade e eficiência](rentabilidade.png)
 
 ## Balanço e endividamento
 
-![Balanço e endividamento]("C:\Users\Marce\OneDrive\Pictures\balanco_endividamento.png")
+![Balanço e endividamento](balanco_endividamento.png)
 
 ## Fluxo de caixa e qualidade do lucro
 
-![Fluxo de caixa e qualidade do lucro]("C:\Users\Marce\OneDrive\Pictures\Fluxo_caixa.png")
+![Fluxo de caixa e qualidade do lucro](Fluxo_caixa.png)
 
 ## Detalhe das demonstrações
 
-![Detalhe das demonstrações]("C:\Users\Marce\OneDrive\Pictures\Demonstracoes.png")
+![Detalhe das demonstrações](Demonstracoes.png)
 
 ## Perfil da empresa
 
-![Perfil da empresa]("C:\Users\Marce\OneDrive\Pictures\Perfil_empresa.png")
+![Perfil da empresa](Perfil_empresa.png)
 
 ---
 
@@ -62,7 +62,7 @@ O relatório tem **6 páginas** com tema escuro, navegação por botões (*Pági
 
 ### 1. Visão Executiva
 
-![Dashboard Geral]("C:\Users\Marce\OneDrive\Pictures\Visão_Executiva.png")
+![Dashboard Geral](Visão_Executiva.png)
 
 Resposta rápida a "quanto lucrou, quem lidera e quão concentrado está".
 
@@ -74,7 +74,7 @@ Resposta rápida a "quanto lucrou, quem lidera e quão concentrado está".
 
 ### 2. Rentabilidade e eficiência
 
-![Rentabilidade e eficiência]("C:\Users\Marce\OneDrive\Pictures\rentabilidade.png")
+![Rentabilidade e eficiência](rentabilidade.png)
 
 - Margem bruta por empresa (somente não financeiras)
 - Matriz **ROE empresa × ano** com escala de cores (vermelho para ROE negativo, verde para ROE alto)
@@ -83,7 +83,7 @@ Resposta rápida a "quanto lucrou, quem lidera e quão concentrado está".
 
 ### 3. Balanço e endividamento
 
-![Balanço e endividamento]("C:\Users\Marce\OneDrive\Pictures\balanco_endividamento.png")
+![Balanço e endividamento](balanco_endividamento.png)
 
 - Endividamento Geral por empresa, com linha de mediana
 - Colunas empilhadas: Patrimônio Líquido + Capital de Terceiros (soma = Ativo Total)
@@ -93,7 +93,7 @@ Resposta rápida a "quanto lucrou, quem lidera e quão concentrado está".
 
 ### 4. Fluxo de caixa e qualidade do lucro
 
-![Fluxo de caixa e qualidade do lucro]("C:\Users\Marce\OneDrive\Pictures\Fluxo_caixa.png")
+![Fluxo de caixa e qualidade do lucro](Fluxo_caixa.png)
 
 - Cards de FCO, Lucro, Conversão de Caixa (FCO/Lucro), Fluxo Livre Aproximado e nº de empresas com FCO < Lucro
 - Cascata FCO → FCI → FCF → Variação de Caixa (por empresa selecionada)
@@ -102,7 +102,7 @@ Resposta rápida a "quanto lucrou, quem lidera e quão concentrado está".
 
 ### 5. Detalhe das demonstrações
 
-![Detalhe das demonstrações]("C:\Users\Marce\OneDrive\Pictures\Demonstracoes.png")
+![Detalhe das demonstrações](Demonstracoes.png)
 
 Página de auditoria: qualquer número das demais páginas pode ser aberto até a conta de origem.
 
@@ -113,7 +113,7 @@ Página de auditoria: qualquer número das demais páginas pode ser aberto até 
 
 ### 6. Perfil da empresa (drill-through)
 
-![Perfil da empresa]("C:\Users\Marce\OneDrive\Pictures\Perfil_empresa.png")
+![Perfil da empresa](Perfil_empresa.png)
 
 Ficha técnica de uma empresa, aberta por clique direito → *Drill-through*.
 

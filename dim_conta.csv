@@ -1,0 +1,317 @@
+﻿sk_conta;demonstracao;nome_demonstracao;cd_conta;ds_conta;conta_label;nivel;conta_pai;ordem_conta
+1;BPA;Balanço Patrimonial - Ativo;1;Ativo Total;1 - Ativo Total;1;;1
+2;BPA;Balanço Patrimonial - Ativo;1.01;Ativo Circulante;1.01 - Ativo Circulante;2;1;2
+3;BPA;Balanço Patrimonial - Ativo;1.01.01;Caixa e Equivalentes de Caixa;1.01.01 - Caixa e Equivalentes de Caixa;3;1.01;3
+4;BPA;Balanço Patrimonial - Ativo;1.01.02;Aplicações Financeiras;1.01.02 - Aplicações Financeiras;3;1.01;4
+5;BPA;Balanço Patrimonial - Ativo;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;1.01.02.01 - Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;4;1.01.02;5
+6;BPA;Balanço Patrimonial - Ativo;1.01.02.01.01;Títulos para Negociação;1.01.02.01.01 - Títulos para Negociação;5;1.01.02.01;6
+7;BPA;Balanço Patrimonial - Ativo;1.01.02.01.02;Títulos Designados a Valor Justo;1.01.02.01.02 - Títulos Designados a Valor Justo;5;1.01.02.01;7
+8;BPA;Balanço Patrimonial - Ativo;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;1.01.02.02 - Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;4;1.01.02;8
+9;BPA;Balanço Patrimonial - Ativo;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;1.01.02.03 - Aplicações Financeiras Avaliadas ao Custo Amortizado;4;1.01.02;9
+10;BPA;Balanço Patrimonial - Ativo;1.01.03;Contas a Receber;1.01.03 - Contas a Receber;3;1.01;10
+11;BPA;Balanço Patrimonial - Ativo;1.01.03.01;Clientes;1.01.03.01 - Clientes;4;1.01.03;11
+12;BPA;Balanço Patrimonial - Ativo;1.01.03.02;Outras Contas a Receber;1.01.03.02 - Outras Contas a Receber;4;1.01.03;12
+13;BPA;Balanço Patrimonial - Ativo;1.01.03.03;Previdência Complementar (com risco atuarial);1.01.03.03 - Previdência Complementar (com risco atuarial);4;1.01.03;13
+14;BPA;Balanço Patrimonial - Ativo;1.01.03.04;Outras Operações;1.01.03.04 - Outras Operações;4;1.01.03;14
+15;BPA;Balanço Patrimonial - Ativo;1.01.04;Estoques;1.01.04 - Estoques;3;1.01;15
+16;BPA;Balanço Patrimonial - Ativo;1.01.05;Ativos Biológicos;1.01.05 - Ativos Biológicos;3;1.01;16
+17;BPA;Balanço Patrimonial - Ativo;1.01.06;Tributos a Recuperar;1.01.06 - Tributos a Recuperar;3;1.01;17
+18;BPA;Balanço Patrimonial - Ativo;1.01.06.01;Tributos Correntes a Recuperar;1.01.06.01 - Tributos Correntes a Recuperar;4;1.01.06;18
+19;BPA;Balanço Patrimonial - Ativo;1.01.07;Despesas Antecipadas;1.01.07 - Despesas Antecipadas;3;1.01;19
+20;BPA;Balanço Patrimonial - Ativo;1.01.08;Outros Ativos Circulantes;1.01.08 - Outros Ativos Circulantes;3;1.01;20
+21;BPA;Balanço Patrimonial - Ativo;1.01.08.01;Ativos Não-Correntes a Venda;1.01.08.01 - Ativos Não-Correntes a Venda;4;1.01.08;21
+22;BPA;Balanço Patrimonial - Ativo;1.01.08.02;Ativos de Operações Descontinuadas;1.01.08.02 - Ativos de Operações Descontinuadas;4;1.01.08;22
+23;BPA;Balanço Patrimonial - Ativo;1.01.08.03;Outros;1.01.08.03 - Outros;4;1.01.08;23
+24;BPA;Balanço Patrimonial - Ativo;1.01.09;Outros Ativos Circulantes;1.01.09 - Outros Ativos Circulantes;3;1.01;24
+25;BPA;Balanço Patrimonial - Ativo;1.01.09.01;Ativos Não Correntes a Venda;1.01.09.01 - Ativos Não Correntes a Venda;4;1.01.09;25
+26;BPA;Balanço Patrimonial - Ativo;1.01.09.02;Ativos de Operações Descontinuadas;1.01.09.02 - Ativos de Operações Descontinuadas;4;1.01.09;26
+27;BPA;Balanço Patrimonial - Ativo;1.01.09.03;Outros;1.01.09.03 - Outros;4;1.01.09;27
+28;BPA;Balanço Patrimonial - Ativo;1.02;Ativo Não Circulante;1.02 - Ativo Não Circulante;2;1;28
+29;BPA;Balanço Patrimonial - Ativo;1.02.01;Ativo Realizável a Longo Prazo;1.02.01 - Ativo Realizável a Longo Prazo;3;1.02;29
+30;BPA;Balanço Patrimonial - Ativo;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;1.02.01.01 - Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;4;1.02.01;30
+31;BPA;Balanço Patrimonial - Ativo;1.02.01.01.01;Títulos Designados a Valor Justo;1.02.01.01.01 - Títulos Designados a Valor Justo;5;1.02.01.01;31
+32;BPA;Balanço Patrimonial - Ativo;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;1.02.01.02 - Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;4;1.02.01;32
+33;BPA;Balanço Patrimonial - Ativo;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;1.02.01.03 - Aplicações Financeiras Avaliadas ao Custo Amortizado;4;1.02.01;33
+34;BPA;Balanço Patrimonial - Ativo;1.02.01.04;Contas a Receber;1.02.01.04 - Contas a Receber;4;1.02.01;34
+35;BPA;Balanço Patrimonial - Ativo;1.02.01.05;Estoques;1.02.01.05 - Estoques;4;1.02.01;35
+36;BPA;Balanço Patrimonial - Ativo;1.02.01.06;Ativos Biológicos;1.02.01.06 - Ativos Biológicos;4;1.02.01;36
+37;BPA;Balanço Patrimonial - Ativo;1.02.01.07;Tributos Diferidos;1.02.01.07 - Tributos Diferidos;4;1.02.01;37
+38;BPA;Balanço Patrimonial - Ativo;1.02.01.08;Despesas Antecipadas;1.02.01.08 - Despesas Antecipadas;4;1.02.01;38
+39;BPA;Balanço Patrimonial - Ativo;1.02.01.09;Créditos com Partes Relacionadas;1.02.01.09 - Créditos com Partes Relacionadas;4;1.02.01;39
+40;BPA;Balanço Patrimonial - Ativo;1.02.01.09.01;Créditos com Coligadas;1.02.01.09.01 - Créditos com Coligadas;5;1.02.01.09;40
+41;BPA;Balanço Patrimonial - Ativo;1.02.01.09.02;Créditos com Controladas;1.02.01.09.02 - Créditos com Controladas;5;1.02.01.09;41
+42;BPA;Balanço Patrimonial - Ativo;1.02.01.10;Outros Ativos Não Circulantes;1.02.01.10 - Outros Ativos Não Circulantes;4;1.02.01;42
+43;BPA;Balanço Patrimonial - Ativo;1.02.01.10.01;Ativos Não-Correntes a Venda;1.02.01.10.01 - Ativos Não-Correntes a Venda;5;1.02.01.10;43
+44;BPA;Balanço Patrimonial - Ativo;1.02.01.10.02;Ativos de Operações Descontinuadas;1.02.01.10.02 - Ativos de Operações Descontinuadas;5;1.02.01.10;44
+45;BPA;Balanço Patrimonial - Ativo;1.02.01.11;Outros Ativos Não Circulantes;1.02.01.11 - Outros Ativos Não Circulantes;4;1.02.01;45
+46;BPA;Balanço Patrimonial - Ativo;1.02.01.11.01;Ativos de Contratos de Seguros;1.02.01.11.01 - Ativos de Contratos de Seguros;5;1.02.01.11;46
+47;BPA;Balanço Patrimonial - Ativo;1.02.01.11.02;Ativos de Contratos de Resseguros;1.02.01.11.02 - Ativos de Contratos de Resseguros;5;1.02.01.11;47
+48;BPA;Balanço Patrimonial - Ativo;1.02.02;Investimentos;1.02.02 - Investimentos;3;1.02;48
+49;BPA;Balanço Patrimonial - Ativo;1.02.02.01;Participações Societárias;1.02.02.01 - Participações Societárias;4;1.02.02;49
+50;BPA;Balanço Patrimonial - Ativo;1.02.02.01.01;Participações em Coligadas;1.02.02.01.01 - Participações em Coligadas;5;1.02.02.01;50
+51;BPA;Balanço Patrimonial - Ativo;1.02.02.01.02;Participações em Controladas;1.02.02.01.02 - Participações em Controladas;5;1.02.02.01;51
+52;BPA;Balanço Patrimonial - Ativo;1.02.02.01.03;Participações em Controladas em Conjunto;1.02.02.01.03 - Participações em Controladas em Conjunto;5;1.02.02.01;52
+53;BPA;Balanço Patrimonial - Ativo;1.02.02.01.04;Outros Investimentos;1.02.02.01.04 - Outros Investimentos;5;1.02.02.01;53
+54;BPA;Balanço Patrimonial - Ativo;1.02.02.01.05;Participações em Controladas em Conjunto no País;1.02.02.01.05 - Participações em Controladas em Conjunto no País;5;1.02.02.01;54
+55;BPA;Balanço Patrimonial - Ativo;1.02.02.01.06;Participações em Controladas em Conjunto no Exterior;1.02.02.01.06 - Participações em Controladas em Conjunto no Exterior;5;1.02.02.01;55
+56;BPA;Balanço Patrimonial - Ativo;1.02.02.01.07;Outros Investimentos;1.02.02.01.07 - Outros Investimentos;5;1.02.02.01;56
+57;BPA;Balanço Patrimonial - Ativo;1.02.02.02;Propriedades para Investimento;1.02.02.02 - Propriedades para Investimento;4;1.02.02;57
+58;BPA;Balanço Patrimonial - Ativo;1.02.03;Imobilizado;1.02.03 - Imobilizado;3;1.02;58
+59;BPA;Balanço Patrimonial - Ativo;1.02.03.01;Imobilizado em Operação;1.02.03.01 - Imobilizado em Operação;4;1.02.03;59
+60;BPA;Balanço Patrimonial - Ativo;1.02.03.02;Direito de Uso em Arrendamento;1.02.03.02 - Direito de Uso em Arrendamento;4;1.02.03;60
+61;BPA;Balanço Patrimonial - Ativo;1.02.03.03;Imobilizado em Andamento;1.02.03.03 - Imobilizado em Andamento;4;1.02.03;61
+62;BPA;Balanço Patrimonial - Ativo;1.02.04;Intangível;1.02.04 - Intangível;3;1.02;62
+63;BPA;Balanço Patrimonial - Ativo;1.02.04.01;Intangíveis;1.02.04.01 - Intangíveis;4;1.02.04;63
+64;BPA;Balanço Patrimonial - Ativo;1.02.04.01.01;Contrato de Concessão;1.02.04.01.01 - Contrato de Concessão;5;1.02.04.01;64
+65;BPA;Balanço Patrimonial - Ativo;1.02.04.02;Aplicações no Mercado Aberto;1.02.04.02 - Aplicações no Mercado Aberto;4;1.02.04;65
+66;BPA;Balanço Patrimonial - Ativo;1.02.04.03;Títulos e Valores Mobiliários;1.02.04.03 - Títulos e Valores Mobiliários;4;1.02.04;66
+67;BPA;Balanço Patrimonial - Ativo;1.02.04.04;Operações de Crédito;1.02.04.04 - Operações de Crédito;4;1.02.04;67
+68;BPA;Balanço Patrimonial - Ativo;1.02.04.05;Provisão para Perdas Esperadas Associadas ao Risco de Crédito;1.02.04.05 - Provisão para Perdas Esperadas Associadas ao Risco de Crédito;4;1.02.04;68
+69;BPA;Balanço Patrimonial - Ativo;1.02.04.06;Operações de Arrendamento;1.02.04.06 - Operações de Arrendamento;4;1.02.04;69
+70;BPA;Balanço Patrimonial - Ativo;1.02.04.07;Provisão para Perdas Esperadas Associadas ao Risco de Crédito de Operações de Arrendamento;1.02.04.07 - Provisão para Perdas Esperadas Associadas ao Risco de Crédito de Operações de Arrendamento;4;1.02.04;70
+71;BPA;Balanço Patrimonial - Ativo;1.02.04.08;Outros Ativos Financeiros;1.02.04.08 - Outros Ativos Financeiros;4;1.02.04;71
+72;BPA;Balanço Patrimonial - Ativo;1.03;Tributos;1.03 - Tributos;2;1;72
+73;BPA;Balanço Patrimonial - Ativo;1.03.01;Imposto de Renda e Contribuição Social - Correntes;1.03.01 - Imposto de Renda e Contribuição Social - Correntes;3;1.03;73
+74;BPA;Balanço Patrimonial - Ativo;1.03.02;Imposto de Renda e Contribuição Social - Diferidos;1.03.02 - Imposto de Renda e Contribuição Social - Diferidos;3;1.03;74
+75;BPA;Balanço Patrimonial - Ativo;1.03.03;Outros;1.03.03 - Outros;3;1.03;75
+76;BPA;Balanço Patrimonial - Ativo;1.04;Outros Ativos;1.04 - Outros Ativos;2;1;76
+77;BPA;Balanço Patrimonial - Ativo;1.04.01;Ativos Não Correntes a Venda;1.04.01 - Ativos Não Correntes a Venda;3;1.04;77
+78;BPA;Balanço Patrimonial - Ativo;1.04.02;Ativos de Operações Descontinuadas;1.04.02 - Ativos de Operações Descontinuadas;3;1.04;78
+79;BPA;Balanço Patrimonial - Ativo;1.04.03;Outros;1.04.03 - Outros;3;1.04;79
+80;BPA;Balanço Patrimonial - Ativo;1.05;Investimentos;1.05 - Investimentos;2;1;80
+81;BPA;Balanço Patrimonial - Ativo;1.05.01;Participações em Coligadas;1.05.01 - Participações em Coligadas;3;1.05;81
+82;BPA;Balanço Patrimonial - Ativo;1.05.02;Participações em Controladas em Conjunto;1.05.02 - Participações em Controladas em Conjunto;3;1.05;82
+83;BPA;Balanço Patrimonial - Ativo;1.05.03;Participações em Controladas;1.05.03 - Participações em Controladas;3;1.05;83
+84;BPA;Balanço Patrimonial - Ativo;1.05.04;Propriedades para Investimento;1.05.04 - Propriedades para Investimento;3;1.05;84
+85;BPA;Balanço Patrimonial - Ativo;1.05.05;Outros Investimentos;1.05.05 - Outros Investimentos;3;1.05;85
+86;BPA;Balanço Patrimonial - Ativo;1.06;Imobilizado;1.06 - Imobilizado;2;1;86
+87;BPA;Balanço Patrimonial - Ativo;1.06.01;Imobilizado de Uso;1.06.01 - Imobilizado de Uso;3;1.06;87
+88;BPA;Balanço Patrimonial - Ativo;1.06.02;Direito de Uso de Arrendamento;1.06.02 - Direito de Uso de Arrendamento;3;1.06;88
+89;BPA;Balanço Patrimonial - Ativo;1.06.03;Depreciação Acumulada;1.06.03 - Depreciação Acumulada;3;1.06;89
+90;BPA;Balanço Patrimonial - Ativo;1.07;Intangível;1.07 - Intangível;2;1;90
+91;BPA;Balanço Patrimonial - Ativo;1.07.01;Intangíveis;1.07.01 - Intangíveis;3;1.07;91
+92;BPA;Balanço Patrimonial - Ativo;1.07.02;Goodwill;1.07.02 - Goodwill;3;1.07;92
+93;BPA;Balanço Patrimonial - Ativo;1.07.03;Amortização Acumulada;1.07.03 - Amortização Acumulada;3;1.07;93
+94;BPP;Balanço Patrimonial - Passivo;2;Passivo Total;2 - Passivo Total;1;;94
+95;BPP;Balanço Patrimonial - Passivo;2.01;Passivo Circulante;2.01 - Passivo Circulante;2;2;95
+96;BPP;Balanço Patrimonial - Passivo;2.01.01;Obrigações Sociais e Trabalhistas;2.01.01 - Obrigações Sociais e Trabalhistas;3;2.01;96
+97;BPP;Balanço Patrimonial - Passivo;2.01.01.01;Obrigações Sociais;2.01.01.01 - Obrigações Sociais;4;2.01.01;97
+98;BPP;Balanço Patrimonial - Passivo;2.01.01.02;Obrigações Trabalhistas;2.01.01.02 - Obrigações Trabalhistas;4;2.01.01;98
+99;BPP;Balanço Patrimonial - Passivo;2.01.02;Fornecedores;2.01.02 - Fornecedores;3;2.01;99
+100;BPP;Balanço Patrimonial - Passivo;2.01.02.01;Fornecedores Nacionais;2.01.02.01 - Fornecedores Nacionais;4;2.01.02;100
+101;BPP;Balanço Patrimonial - Passivo;2.01.02.02;Fornecedores Estrangeiros;2.01.02.02 - Fornecedores Estrangeiros;4;2.01.02;101
+102;BPP;Balanço Patrimonial - Passivo;2.01.02.03;Previdência Complementar (com risco atuarial);2.01.02.03 - Previdência Complementar (com risco atuarial);4;2.01.02;102
+103;BPP;Balanço Patrimonial - Passivo;2.01.02.04;Outras Operações;2.01.02.04 - Outras Operações;4;2.01.02;103
+104;BPP;Balanço Patrimonial - Passivo;2.01.03;Obrigações Fiscais;2.01.03 - Obrigações Fiscais;3;2.01;104
+105;BPP;Balanço Patrimonial - Passivo;2.01.03.01;Obrigações Fiscais Federais;2.01.03.01 - Obrigações Fiscais Federais;4;2.01.03;105
+106;BPP;Balanço Patrimonial - Passivo;2.01.03.01.01;Imposto de Renda e Contribuição Social a Pagar;2.01.03.01.01 - Imposto de Renda e Contribuição Social a Pagar;5;2.01.03.01;106
+107;BPP;Balanço Patrimonial - Passivo;2.01.03.02;Obrigações Fiscais Estaduais;2.01.03.02 - Obrigações Fiscais Estaduais;4;2.01.03;107
+108;BPP;Balanço Patrimonial - Passivo;2.01.03.03;Obrigações Fiscais Municipais;2.01.03.03 - Obrigações Fiscais Municipais;4;2.01.03;108
+109;BPP;Balanço Patrimonial - Passivo;2.01.04;Empréstimos e Financiamentos;2.01.04 - Empréstimos e Financiamentos;3;2.01;109
+110;BPP;Balanço Patrimonial - Passivo;2.01.04.01;Empréstimos e Financiamentos;2.01.04.01 - Empréstimos e Financiamentos;4;2.01.04;110
+111;BPP;Balanço Patrimonial - Passivo;2.01.04.01.01;Em Moeda Nacional;2.01.04.01.01 - Em Moeda Nacional;5;2.01.04.01;111
+112;BPP;Balanço Patrimonial - Passivo;2.01.04.01.02;Em Moeda Estrangeira;2.01.04.01.02 - Em Moeda Estrangeira;5;2.01.04.01;112
+113;BPP;Balanço Patrimonial - Passivo;2.01.04.02;Debêntures;2.01.04.02 - Debêntures;4;2.01.04;113
+114;BPP;Balanço Patrimonial - Passivo;2.01.04.03;Financiamento por Arrendamento;2.01.04.03 - Financiamento por Arrendamento;4;2.01.04;114
+115;BPP;Balanço Patrimonial - Passivo;2.01.04.04;Outras Provisões;2.01.04.04 - Outras Provisões;4;2.01.04;115
+116;BPP;Balanço Patrimonial - Passivo;2.01.05;Outras Obrigações;2.01.05 - Outras Obrigações;3;2.01;116
+117;BPP;Balanço Patrimonial - Passivo;2.01.05.01;Passivos com Partes Relacionadas;2.01.05.01 - Passivos com Partes Relacionadas;4;2.01.05;117
+118;BPP;Balanço Patrimonial - Passivo;2.01.05.01.01;Débitos com Coligadas;2.01.05.01.01 - Débitos com Coligadas;5;2.01.05.01;118
+119;BPP;Balanço Patrimonial - Passivo;2.01.05.01.02;Débitos com Controladas;2.01.05.01.02 - Débitos com Controladas;5;2.01.05.01;119
+120;BPP;Balanço Patrimonial - Passivo;2.01.05.01.03;Débitos com Controladores;2.01.05.01.03 - Débitos com Controladores;5;2.01.05.01;120
+121;BPP;Balanço Patrimonial - Passivo;2.01.05.01.04;Débitos com Outras Partes Relacionadas;2.01.05.01.04 - Débitos com Outras Partes Relacionadas;5;2.01.05.01;121
+122;BPP;Balanço Patrimonial - Passivo;2.01.05.02;Outros;2.01.05.02 - Outros;4;2.01.05;122
+123;BPP;Balanço Patrimonial - Passivo;2.01.05.02.01;Dividendos e JCP a Pagar;2.01.05.02.01 - Dividendos e JCP a Pagar;5;2.01.05.02;123
+124;BPP;Balanço Patrimonial - Passivo;2.01.05.02.02;Dividendo Mínimo Obrigatório a Pagar;2.01.05.02.02 - Dividendo Mínimo Obrigatório a Pagar;5;2.01.05.02;124
+125;BPP;Balanço Patrimonial - Passivo;2.01.05.02.03;Obrigações por Pagamentos Baseados em Ações;2.01.05.02.03 - Obrigações por Pagamentos Baseados em Ações;5;2.01.05.02;125
+126;BPP;Balanço Patrimonial - Passivo;2.01.06;Provisões;2.01.06 - Provisões;3;2.01;126
+127;BPP;Balanço Patrimonial - Passivo;2.01.06.01;Provisões Fiscais Previdenciárias Trabalhistas e Cíveis;2.01.06.01 - Provisões Fiscais Previdenciárias Trabalhistas e Cíveis;4;2.01.06;127
+128;BPP;Balanço Patrimonial - Passivo;2.01.06.01.01;Provisões Fiscais;2.01.06.01.01 - Provisões Fiscais;5;2.01.06.01;128
+129;BPP;Balanço Patrimonial - Passivo;2.01.06.01.02;Provisões Previdenciárias e Trabalhistas;2.01.06.01.02 - Provisões Previdenciárias e Trabalhistas;5;2.01.06.01;129
+130;BPP;Balanço Patrimonial - Passivo;2.01.06.01.03;Provisões para Benefícios a Empregados;2.01.06.01.03 - Provisões para Benefícios a Empregados;5;2.01.06.01;130
+131;BPP;Balanço Patrimonial - Passivo;2.01.06.01.04;Provisões Cíveis;2.01.06.01.04 - Provisões Cíveis;5;2.01.06.01;131
+132;BPP;Balanço Patrimonial - Passivo;2.01.06.02;Outras Provisões;2.01.06.02 - Outras Provisões;4;2.01.06;132
+133;BPP;Balanço Patrimonial - Passivo;2.01.06.02.01;Provisões para Garantias;2.01.06.02.01 - Provisões para Garantias;5;2.01.06.02;133
+134;BPP;Balanço Patrimonial - Passivo;2.01.06.02.02;Provisões para Reestruturação;2.01.06.02.02 - Provisões para Reestruturação;5;2.01.06.02;134
+135;BPP;Balanço Patrimonial - Passivo;2.01.06.02.03;Provisões para Passivos Ambientais e de Desativação;2.01.06.02.03 - Provisões para Passivos Ambientais e de Desativação;5;2.01.06.02;135
+136;BPP;Balanço Patrimonial - Passivo;2.01.07;Passivos sobre Ativos Não-Correntes a Venda e Descontinuados;2.01.07 - Passivos sobre Ativos Não-Correntes a Venda e Descontinuados;3;2.01;136
+137;BPP;Balanço Patrimonial - Passivo;2.01.07.01;Passivos sobre Ativos Não-Correntes a Venda;2.01.07.01 - Passivos sobre Ativos Não-Correntes a Venda;4;2.01.07;137
+138;BPP;Balanço Patrimonial - Passivo;2.01.07.02;Passivos sobre Ativos de Operações Descontinuadas;2.01.07.02 - Passivos sobre Ativos de Operações Descontinuadas;4;2.01.07;138
+139;BPP;Balanço Patrimonial - Passivo;2.02;Passivo Não Circulante;2.02 - Passivo Não Circulante;2;2;139
+140;BPP;Balanço Patrimonial - Passivo;2.02.01;Empréstimos e Financiamentos;2.02.01 - Empréstimos e Financiamentos;3;2.02;140
+141;BPP;Balanço Patrimonial - Passivo;2.02.01.01;Empréstimos e Financiamentos;2.02.01.01 - Empréstimos e Financiamentos;4;2.02.01;141
+142;BPP;Balanço Patrimonial - Passivo;2.02.01.01.01;Em Moeda Nacional;2.02.01.01.01 - Em Moeda Nacional;5;2.02.01.01;142
+143;BPP;Balanço Patrimonial - Passivo;2.02.01.01.02;Em Moeda Estrangeira;2.02.01.01.02 - Em Moeda Estrangeira;5;2.02.01.01;143
+144;BPP;Balanço Patrimonial - Passivo;2.02.01.02;Debêntures;2.02.01.02 - Debêntures;4;2.02.01;144
+145;BPP;Balanço Patrimonial - Passivo;2.02.01.02.01;Passivos de Contratos de Seguros;2.02.01.02.01 - Passivos de Contratos de Seguros;5;2.02.01.02;145
+146;BPP;Balanço Patrimonial - Passivo;2.02.01.02.02;Passivos de Contratos de Resseguros;2.02.01.02.02 - Passivos de Contratos de Resseguros;5;2.02.01.02;146
+147;BPP;Balanço Patrimonial - Passivo;2.02.01.02.03;Previdência Complementar (com risco atuarial);2.02.01.02.03 - Previdência Complementar (com risco atuarial);5;2.02.01.02;147
+148;BPP;Balanço Patrimonial - Passivo;2.02.01.02.04;Outras Operações;2.02.01.02.04 - Outras Operações;5;2.02.01.02;148
+149;BPP;Balanço Patrimonial - Passivo;2.02.01.03;Financiamento por Arrendamento;2.02.01.03 - Financiamento por Arrendamento;4;2.02.01;149
+150;BPP;Balanço Patrimonial - Passivo;2.02.01.03.01;Seguros e Resseguros;2.02.01.03.01 - Seguros e Resseguros;5;2.02.01.03;150
+151;BPP;Balanço Patrimonial - Passivo;2.02.01.03.02;Previdência Complementar;2.02.01.03.02 - Previdência Complementar;5;2.02.01.03;151
+152;BPP;Balanço Patrimonial - Passivo;2.02.01.03.03;Capitalização;2.02.01.03.03 - Capitalização;5;2.02.01.03;152
+153;BPP;Balanço Patrimonial - Passivo;2.02.01.03.04;Outras Provisões;2.02.01.03.04 - Outras Provisões;5;2.02.01.03;153
+154;BPP;Balanço Patrimonial - Passivo;2.02.01.04;Outros Passivos;2.02.01.04 - Outros Passivos;4;2.02.01;154
+155;BPP;Balanço Patrimonial - Passivo;2.02.01.05;Tributos Diferidos;2.02.01.05 - Tributos Diferidos;4;2.02.01;155
+156;BPP;Balanço Patrimonial - Passivo;2.02.01.06;Passivos sobre Ativos Não Correntes a Venda e Descontinuados;2.02.01.06 - Passivos sobre Ativos Não Correntes a Venda e Descontinuados;4;2.02.01;156
+157;BPP;Balanço Patrimonial - Passivo;2.02.01.06.01;Passivos sobre Ativos Não Correntes a Venda;2.02.01.06.01 - Passivos sobre Ativos Não Correntes a Venda;5;2.02.01.06;157
+158;BPP;Balanço Patrimonial - Passivo;2.02.01.06.02;Passivos sobre Ativos de Operações Descontinuadas;2.02.01.06.02 - Passivos sobre Ativos de Operações Descontinuadas;5;2.02.01.06;158
+159;BPP;Balanço Patrimonial - Passivo;2.02.01.07;Lucros e Receitas a Apropriar;2.02.01.07 - Lucros e Receitas a Apropriar;4;2.02.01;159
+160;BPP;Balanço Patrimonial - Passivo;2.02.01.07.01;Lucros a Apropriar;2.02.01.07.01 - Lucros a Apropriar;5;2.02.01.07;160
+161;BPP;Balanço Patrimonial - Passivo;2.02.01.07.02;Receitas a Apropriar;2.02.01.07.02 - Receitas a Apropriar;5;2.02.01.07;161
+162;BPP;Balanço Patrimonial - Passivo;2.02.01.07.03;Subvenções de Investimento a Apropriar;2.02.01.07.03 - Subvenções de Investimento a Apropriar;5;2.02.01.07;162
+163;BPP;Balanço Patrimonial - Passivo;2.02.01.08;Adiantamento para Futuro Aumento Capital;2.02.01.08 - Adiantamento para Futuro Aumento Capital;4;2.02.01;163
+164;BPP;Balanço Patrimonial - Passivo;2.02.02;Outras Obrigações;2.02.02 - Outras Obrigações;3;2.02;164
+165;BPP;Balanço Patrimonial - Passivo;2.02.02.01;Passivos com Partes Relacionadas;2.02.02.01 - Passivos com Partes Relacionadas;4;2.02.02;165
+166;BPP;Balanço Patrimonial - Passivo;2.02.02.01.01;Débitos com Coligadas;2.02.02.01.01 - Débitos com Coligadas;5;2.02.02.01;166
+167;BPP;Balanço Patrimonial - Passivo;2.02.02.01.02;Débitos com Controladas;2.02.02.01.02 - Débitos com Controladas;5;2.02.02.01;167
+168;BPP;Balanço Patrimonial - Passivo;2.02.02.01.03;Débitos com Controladores;2.02.02.01.03 - Débitos com Controladores;5;2.02.02.01;168
+169;BPP;Balanço Patrimonial - Passivo;2.02.02.01.04;Débitos com Outras Partes Relacionadas;2.02.02.01.04 - Débitos com Outras Partes Relacionadas;5;2.02.02.01;169
+170;BPP;Balanço Patrimonial - Passivo;2.02.02.02;Outros;2.02.02.02 - Outros;4;2.02.02;170
+171;BPP;Balanço Patrimonial - Passivo;2.02.02.02.01;Obrigações por Pagamentos Baseados em Ações;2.02.02.02.01 - Obrigações por Pagamentos Baseados em Ações;5;2.02.02.02;171
+172;BPP;Balanço Patrimonial - Passivo;2.02.02.02.02;Adiantamento para Futuro Aumento de Capital;2.02.02.02.02 - Adiantamento para Futuro Aumento de Capital;5;2.02.02.02;172
+173;BPP;Balanço Patrimonial - Passivo;2.02.03;Tributos Diferidos;2.02.03 - Tributos Diferidos;3;2.02;173
+174;BPP;Balanço Patrimonial - Passivo;2.02.03.01;Imposto de Renda e Contribuição Social Diferidos;2.02.03.01 - Imposto de Renda e Contribuição Social Diferidos;4;2.02.03;174
+175;BPP;Balanço Patrimonial - Passivo;2.02.04;Provisões;2.02.04 - Provisões;3;2.02;175
+176;BPP;Balanço Patrimonial - Passivo;2.02.04.01;Provisões Fiscais Previdenciárias Trabalhistas e Cíveis;2.02.04.01 - Provisões Fiscais Previdenciárias Trabalhistas e Cíveis;4;2.02.04;176
+177;BPP;Balanço Patrimonial - Passivo;2.02.04.01.01;Provisões Fiscais;2.02.04.01.01 - Provisões Fiscais;5;2.02.04.01;177
+178;BPP;Balanço Patrimonial - Passivo;2.02.04.01.02;Provisões Previdenciárias e Trabalhistas;2.02.04.01.02 - Provisões Previdenciárias e Trabalhistas;5;2.02.04.01;178
+179;BPP;Balanço Patrimonial - Passivo;2.02.04.01.03;Provisões para Benefícios a Empregados;2.02.04.01.03 - Provisões para Benefícios a Empregados;5;2.02.04.01;179
+180;BPP;Balanço Patrimonial - Passivo;2.02.04.01.04;Provisões Cíveis;2.02.04.01.04 - Provisões Cíveis;5;2.02.04.01;180
+181;BPP;Balanço Patrimonial - Passivo;2.02.04.02;Outras Provisões;2.02.04.02 - Outras Provisões;4;2.02.04;181
+182;BPP;Balanço Patrimonial - Passivo;2.02.04.02.01;Provisões para Garantias;2.02.04.02.01 - Provisões para Garantias;5;2.02.04.02;182
+183;BPP;Balanço Patrimonial - Passivo;2.02.04.02.02;Provisões para Reestruturação;2.02.04.02.02 - Provisões para Reestruturação;5;2.02.04.02;183
+184;BPP;Balanço Patrimonial - Passivo;2.02.04.02.03;Provisões para Passivos Ambientais e de Desativação;2.02.04.02.03 - Provisões para Passivos Ambientais e de Desativação;5;2.02.04.02;184
+185;BPP;Balanço Patrimonial - Passivo;2.02.05;Passivos sobre Ativos Não-Correntes a Venda e Descontinuados;2.02.05 - Passivos sobre Ativos Não-Correntes a Venda e Descontinuados;3;2.02;185
+186;BPP;Balanço Patrimonial - Passivo;2.02.05.01;Passivos sobre Ativos Não-Correntes a Venda;2.02.05.01 - Passivos sobre Ativos Não-Correntes a Venda;4;2.02.05;186
+187;BPP;Balanço Patrimonial - Passivo;2.02.05.02;Passivos sobre Ativos de Operações Descontinuadas;2.02.05.02 - Passivos sobre Ativos de Operações Descontinuadas;4;2.02.05;187
+188;BPP;Balanço Patrimonial - Passivo;2.02.06;Lucros e Receitas a Apropriar;2.02.06 - Lucros e Receitas a Apropriar;3;2.02;188
+189;BPP;Balanço Patrimonial - Passivo;2.02.06.01;Lucros a Apropriar;2.02.06.01 - Lucros a Apropriar;4;2.02.06;189
+190;BPP;Balanço Patrimonial - Passivo;2.02.06.02;Receitas a Apropriar;2.02.06.02 - Receitas a Apropriar;4;2.02.06;190
+191;BPP;Balanço Patrimonial - Passivo;2.02.06.03;Subvenções de Investimento a Apropriar;2.02.06.03 - Subvenções de Investimento a Apropriar;4;2.02.06;191
+192;BPP;Balanço Patrimonial - Passivo;2.03;Patrimônio Líquido;2.03 - Patrimônio Líquido;2;2;192
+193;BPP;Balanço Patrimonial - Passivo;2.03.01;Capital Social Realizado;2.03.01 - Capital Social Realizado;3;2.03;193
+194;BPP;Balanço Patrimonial - Passivo;2.03.02;Reservas de Capital;2.03.02 - Reservas de Capital;3;2.03;194
+195;BPP;Balanço Patrimonial - Passivo;2.03.02.01;Ágio na Emissão de Ações;2.03.02.01 - Ágio na Emissão de Ações;4;2.03.02;195
+196;BPP;Balanço Patrimonial - Passivo;2.03.02.02;Reserva Especial de Ágio na Incorporação;2.03.02.02 - Reserva Especial de Ágio na Incorporação;4;2.03.02;196
+197;BPP;Balanço Patrimonial - Passivo;2.03.02.03;Alienação de Bônus de Subscrição;2.03.02.03 - Alienação de Bônus de Subscrição;4;2.03.02;197
+198;BPP;Balanço Patrimonial - Passivo;2.03.02.04;Opções Outorgadas;2.03.02.04 - Opções Outorgadas;4;2.03.02;198
+199;BPP;Balanço Patrimonial - Passivo;2.03.02.05;Ações em Tesouraria;2.03.02.05 - Ações em Tesouraria;4;2.03.02;199
+200;BPP;Balanço Patrimonial - Passivo;2.03.02.06;Adiantamento para Futuro Aumento de Capital;2.03.02.06 - Adiantamento para Futuro Aumento de Capital;4;2.03.02;200
+201;BPP;Balanço Patrimonial - Passivo;2.03.03;Reservas de Reavaliação;2.03.03 - Reservas de Reavaliação;3;2.03;201
+202;BPP;Balanço Patrimonial - Passivo;2.03.03.01;Ativos Próprios;2.03.03.01 - Ativos Próprios;4;2.03.03;202
+203;BPP;Balanço Patrimonial - Passivo;2.03.03.02;Controladas/Coligadas;2.03.03.02 - Controladas/Coligadas;4;2.03.03;203
+204;BPP;Balanço Patrimonial - Passivo;2.03.04;Reservas de Lucros;2.03.04 - Reservas de Lucros;3;2.03;204
+205;BPP;Balanço Patrimonial - Passivo;2.03.04.01;Reserva Legal;2.03.04.01 - Reserva Legal;4;2.03.04;205
+206;BPP;Balanço Patrimonial - Passivo;2.03.04.02;Reserva Estatutária;2.03.04.02 - Reserva Estatutária;4;2.03.04;206
+207;BPP;Balanço Patrimonial - Passivo;2.03.04.03;Reserva para Contingências;2.03.04.03 - Reserva para Contingências;4;2.03.04;207
+208;BPP;Balanço Patrimonial - Passivo;2.03.04.04;Reserva de Lucros a Realizar;2.03.04.04 - Reserva de Lucros a Realizar;4;2.03.04;208
+209;BPP;Balanço Patrimonial - Passivo;2.03.04.05;Reserva de Retenção de Lucros;2.03.04.05 - Reserva de Retenção de Lucros;4;2.03.04;209
+210;BPP;Balanço Patrimonial - Passivo;2.03.04.06;Reserva Especial para Dividendos Não Distribuídos;2.03.04.06 - Reserva Especial para Dividendos Não Distribuídos;4;2.03.04;210
+211;BPP;Balanço Patrimonial - Passivo;2.03.04.07;Reserva de Incentivos Fiscais;2.03.04.07 - Reserva de Incentivos Fiscais;4;2.03.04;211
+212;BPP;Balanço Patrimonial - Passivo;2.03.04.08;Dividendo Adicional Proposto;2.03.04.08 - Dividendo Adicional Proposto;4;2.03.04;212
+213;BPP;Balanço Patrimonial - Passivo;2.03.04.09;Ações em Tesouraria;2.03.04.09 - Ações em Tesouraria;4;2.03.04;213
+214;BPP;Balanço Patrimonial - Passivo;2.03.05;Lucros/Prejuízos Acumulados;2.03.05 - Lucros/Prejuízos Acumulados;3;2.03;214
+215;BPP;Balanço Patrimonial - Passivo;2.03.06;Ajustes de Avaliação Patrimonial;2.03.06 - Ajustes de Avaliação Patrimonial;3;2.03;215
+216;BPP;Balanço Patrimonial - Passivo;2.03.07;Ajustes Acumulados de Conversão;2.03.07 - Ajustes Acumulados de Conversão;3;2.03;216
+217;BPP;Balanço Patrimonial - Passivo;2.03.08;Outros Resultados Abrangentes;2.03.08 - Outros Resultados Abrangentes;3;2.03;217
+218;BPP;Balanço Patrimonial - Passivo;2.04;Passivos Fiscais;2.04 - Passivos Fiscais;2;2;218
+219;BPP;Balanço Patrimonial - Passivo;2.05;Outros Passivos;2.05 - Outros Passivos;2;2;219
+220;BPP;Balanço Patrimonial - Passivo;2.06;Passivos sobre Ativos Não Correntes a Venda e Descontinuados;2.06 - Passivos sobre Ativos Não Correntes a Venda e Descontinuados;2;2;220
+221;BPP;Balanço Patrimonial - Passivo;2.06.01;Passivos sobre Ativos Não Correntes a Venda;2.06.01 - Passivos sobre Ativos Não Correntes a Venda;3;2.06;221
+222;BPP;Balanço Patrimonial - Passivo;2.06.02;Passivos sobre Ativos de Operações Descontinuadas;2.06.02 - Passivos sobre Ativos de Operações Descontinuadas;3;2.06;222
+223;BPP;Balanço Patrimonial - Passivo;2.07;Patrimônio Líquido;2.07 - Patrimônio Líquido;2;2;223
+224;BPP;Balanço Patrimonial - Passivo;2.07.01;Capital Social Realizado;2.07.01 - Capital Social Realizado;3;2.07;224
+225;BPP;Balanço Patrimonial - Passivo;2.07.02;Reservas de Capital;2.07.02 - Reservas de Capital;3;2.07;225
+226;BPP;Balanço Patrimonial - Passivo;2.07.02.01;Ágio na Emissão de Ações;2.07.02.01 - Ágio na Emissão de Ações;4;2.07.02;226
+227;BPP;Balanço Patrimonial - Passivo;2.07.02.02;Reserva Especial de Ágio na Incorporação;2.07.02.02 - Reserva Especial de Ágio na Incorporação;4;2.07.02;227
+228;BPP;Balanço Patrimonial - Passivo;2.07.02.03;Alienação de Bônus de Subscrição;2.07.02.03 - Alienação de Bônus de Subscrição;4;2.07.02;228
+229;BPP;Balanço Patrimonial - Passivo;2.07.02.04;Opções Outorgadas;2.07.02.04 - Opções Outorgadas;4;2.07.02;229
+230;BPP;Balanço Patrimonial - Passivo;2.07.02.05;Ações em Tesouraria;2.07.02.05 - Ações em Tesouraria;4;2.07.02;230
+231;BPP;Balanço Patrimonial - Passivo;2.07.03;Reservas de Reavaliação;2.07.03 - Reservas de Reavaliação;3;2.07;231
+232;BPP;Balanço Patrimonial - Passivo;2.07.04;Reservas de Lucros;2.07.04 - Reservas de Lucros;3;2.07;232
+233;BPP;Balanço Patrimonial - Passivo;2.07.04.01;Reserva Legal;2.07.04.01 - Reserva Legal;4;2.07.04;233
+234;BPP;Balanço Patrimonial - Passivo;2.07.04.02;Reserva Estatutária;2.07.04.02 - Reserva Estatutária;4;2.07.04;234
+235;BPP;Balanço Patrimonial - Passivo;2.07.04.03;Reserva para Contingências;2.07.04.03 - Reserva para Contingências;4;2.07.04;235
+236;BPP;Balanço Patrimonial - Passivo;2.07.04.04;Reserva de Lucros a Realizar;2.07.04.04 - Reserva de Lucros a Realizar;4;2.07.04;236
+237;BPP;Balanço Patrimonial - Passivo;2.07.04.05;Reserva de Retenção de Lucros;2.07.04.05 - Reserva de Retenção de Lucros;4;2.07.04;237
+238;BPP;Balanço Patrimonial - Passivo;2.07.04.06;Reserva Especial para Dividendos Não Distribuídos;2.07.04.06 - Reserva Especial para Dividendos Não Distribuídos;4;2.07.04;238
+239;BPP;Balanço Patrimonial - Passivo;2.07.04.07;Reserva de Incentivos Fiscais;2.07.04.07 - Reserva de Incentivos Fiscais;4;2.07.04;239
+240;BPP;Balanço Patrimonial - Passivo;2.07.04.08;Dividendo Adicional Proposto;2.07.04.08 - Dividendo Adicional Proposto;4;2.07.04;240
+241;BPP;Balanço Patrimonial - Passivo;2.07.04.09;Ações em Tesouraria;2.07.04.09 - Ações em Tesouraria;4;2.07.04;241
+242;BPP;Balanço Patrimonial - Passivo;2.07.05;Lucros/Prejuízos Acumulados;2.07.05 - Lucros/Prejuízos Acumulados;3;2.07;242
+243;BPP;Balanço Patrimonial - Passivo;2.07.06;Ajustes de Avaliação Patrimonial;2.07.06 - Ajustes de Avaliação Patrimonial;3;2.07;243
+244;BPP;Balanço Patrimonial - Passivo;2.07.07;Ajustes Acumulados de Conversão;2.07.07 - Ajustes Acumulados de Conversão;3;2.07;244
+245;BPP;Balanço Patrimonial - Passivo;2.07.08;Outros Resultados Abrangentes;2.07.08 - Outros Resultados Abrangentes;3;2.07;245
+246;DRE;Demonstração do Resultado;3.01;Receita de Venda de Bens e/ou Serviços;3.01 - Receita de Venda de Bens e/ou Serviços;2;3;246
+247;DRE;Demonstração do Resultado;3.01.01;Operações de Seguros;3.01.01 - Operações de Seguros;3;3.01;247
+248;DRE;Demonstração do Resultado;3.01.01.01;Prêmios de Seguros Ganhos;3.01.01.01 - Prêmios de Seguros Ganhos;4;3.01.01;248
+249;DRE;Demonstração do Resultado;3.01.01.02;Outras Receitas de Seguros;3.01.01.02 - Outras Receitas de Seguros;4;3.01.01;249
+250;DRE;Demonstração do Resultado;3.01.02;Operações de Resseguros;3.01.02 - Operações de Resseguros;3;3.01;250
+251;DRE;Demonstração do Resultado;3.01.02.01;Prêmios de Resseguros Ganhos;3.01.02.01 - Prêmios de Resseguros Ganhos;4;3.01.02;251
+252;DRE;Demonstração do Resultado;3.01.02.02;Outras Receitas de Resseguros;3.01.02.02 - Outras Receitas de Resseguros;4;3.01.02;252
+253;DRE;Demonstração do Resultado;3.01.03;Operações de Previdência Complementar;3.01.03 - Operações de Previdência Complementar;3;3.01;253
+254;DRE;Demonstração do Resultado;3.01.03.01;Rendas de Contribuições Retidas;3.01.03.01 - Rendas de Contribuições Retidas;4;3.01.03;254
+255;DRE;Demonstração do Resultado;3.01.03.02;Variações das Provisões Técnicas;3.01.03.02 - Variações das Provisões Técnicas;4;3.01.03;255
+256;DRE;Demonstração do Resultado;3.01.03.03;Outras Receitas de Prev. Complementar;3.01.03.03 - Outras Receitas de Prev. Complementar;4;3.01.03;256
+257;DRE;Demonstração do Resultado;3.01.04;Operações de Capitalização;3.01.04 - Operações de Capitalização;3;3.01;257
+258;DRE;Demonstração do Resultado;3.01.04.01;Receita Líquida com Títs. Capitalização;3.01.04.01 - Receita Líquida com Títs. Capitalização;4;3.01.04;258
+259;DRE;Demonstração do Resultado;3.01.04.02;Variações das Provisões Técnicas;3.01.04.02 - Variações das Provisões Técnicas;4;3.01.04;259
+260;DRE;Demonstração do Resultado;3.01.04.03;Outras Receitas de Capitalização;3.01.04.03 - Outras Receitas de Capitalização;4;3.01.04;260
+261;DRE;Demonstração do Resultado;3.02;Custo dos Bens e/ou Serviços Vendidos;3.02 - Custo dos Bens e/ou Serviços Vendidos;2;3;261
+262;DRE;Demonstração do Resultado;3.02.01;Operações de Seguros;3.02.01 - Operações de Seguros;3;3.02;262
+263;DRE;Demonstração do Resultado;3.02.01.01;Sinistros Retidos de Seguros;3.02.01.01 - Sinistros Retidos de Seguros;4;3.02.01;263
+264;DRE;Demonstração do Resultado;3.02.01.02;Despesas de Comercialização de Seguros;3.02.01.02 - Despesas de Comercialização de Seguros;4;3.02.01;264
+265;DRE;Demonstração do Resultado;3.02.01.03;Outras Despesas de Seguros;3.02.01.03 - Outras Despesas de Seguros;4;3.02.01;265
+266;DRE;Demonstração do Resultado;3.02.02;Operações de Resseguros;3.02.02 - Operações de Resseguros;3;3.02;266
+267;DRE;Demonstração do Resultado;3.02.02.01;Sinistros Retidos de Resseguros;3.02.02.01 - Sinistros Retidos de Resseguros;4;3.02.02;267
+268;DRE;Demonstração do Resultado;3.02.02.02;Despesas de Comercialização de Resseguros;3.02.02.02 - Despesas de Comercialização de Resseguros;4;3.02.02;268
+269;DRE;Demonstração do Resultado;3.02.02.03;Outras Despesas de Resseguros;3.02.02.03 - Outras Despesas de Resseguros;4;3.02.02;269
+270;DRE;Demonstração do Resultado;3.02.03;Operações de Previdência Complementar;3.02.03 - Operações de Previdência Complementar;3;3.02;270
+271;DRE;Demonstração do Resultado;3.02.03.01;Despesas com Benefícios e Resgates;3.02.03.01 - Despesas com Benefícios e Resgates;4;3.02.03;271
+272;DRE;Demonstração do Resultado;3.02.03.02;Despesas de Comercialização de Prev. Complementar;3.02.03.02 - Despesas de Comercialização de Prev. Complementar;4;3.02.03;272
+273;DRE;Demonstração do Resultado;3.02.03.03;Outras Despesas de Prev. Complementar;3.02.03.03 - Outras Despesas de Prev. Complementar;4;3.02.03;273
+274;DRE;Demonstração do Resultado;3.02.04;Operações de Capitalização;3.02.04 - Operações de Capitalização;3;3.02;274
+275;DRE;Demonstração do Resultado;3.02.04.01;Despesas com Resgates e Sorteios;3.02.04.01 - Despesas com Resgates e Sorteios;4;3.02.04;275
+276;DRE;Demonstração do Resultado;3.02.04.02;Despesas de Comercialização de Op. de Capitalização;3.02.04.02 - Despesas de Comercialização de Op. de Capitalização;4;3.02.04;276
+277;DRE;Demonstração do Resultado;3.02.04.03;Outras Despesas de Op. de Capitalização;3.02.04.03 - Outras Despesas de Op. de Capitalização;4;3.02.04;277
+278;DRE;Demonstração do Resultado;3.03;Resultado Bruto;3.03 - Resultado Bruto;2;3;278
+279;DRE;Demonstração do Resultado;3.04;Despesas/Receitas Operacionais;3.04 - Despesas/Receitas Operacionais;2;3;279
+280;DRE;Demonstração do Resultado;3.04.01;Despesas com Vendas;3.04.01 - Despesas com Vendas;3;3.04;280
+281;DRE;Demonstração do Resultado;3.04.02;Despesas Gerais e Administrativas;3.04.02 - Despesas Gerais e Administrativas;3;3.04;281
+282;DRE;Demonstração do Resultado;3.04.03;Perdas pela Não Recuperabilidade de Ativos;3.04.03 - Perdas pela Não Recuperabilidade de Ativos;3;3.04;282
+283;DRE;Demonstração do Resultado;3.04.04;Outras Receitas Operacionais;3.04.04 - Outras Receitas Operacionais;3;3.04;283
+284;DRE;Demonstração do Resultado;3.04.05;Outras Despesas Operacionais;3.04.05 - Outras Despesas Operacionais;3;3.04;284
+285;DRE;Demonstração do Resultado;3.04.06;Resultado de Equivalência Patrimonial;3.04.06 - Resultado de Equivalência Patrimonial;3;3.04;285
+286;DRE;Demonstração do Resultado;3.04.07;Outras Despesas Operacionais;3.04.07 - Outras Despesas Operacionais;3;3.04;286
+287;DRE;Demonstração do Resultado;3.04.08;Resultado da Equivalência Patrimonial;3.04.08 - Resultado da Equivalência Patrimonial;3;3.04;287
+288;DRE;Demonstração do Resultado;3.05;Resultado Antes do Resultado Financeiro e dos Tributos;3.05 - Resultado Antes do Resultado Financeiro e dos Tributos;2;3;288
+289;DRE;Demonstração do Resultado;3.06;Resultado Financeiro;3.06 - Resultado Financeiro;2;3;289
+290;DRE;Demonstração do Resultado;3.06.01;Receitas Financeiras;3.06.01 - Receitas Financeiras;3;3.06;290
+291;DRE;Demonstração do Resultado;3.06.02;Despesas Financeiras;3.06.02 - Despesas Financeiras;3;3.06;291
+292;DRE;Demonstração do Resultado;3.07;Resultado Antes dos Tributos sobre o Lucro;3.07 - Resultado Antes dos Tributos sobre o Lucro;2;3;292
+293;DRE;Demonstração do Resultado;3.08;Imposto de Renda e Contribuição Social sobre o Lucro;3.08 - Imposto de Renda e Contribuição Social sobre o Lucro;2;3;293
+294;DRE;Demonstração do Resultado;3.08.01;Corrente;3.08.01 - Corrente;3;3.08;294
+295;DRE;Demonstração do Resultado;3.08.02;Diferido;3.08.02 - Diferido;3;3.08;295
+296;DRE;Demonstração do Resultado;3.09;Resultado Líquido das Operações Continuadas;3.09 - Resultado Líquido das Operações Continuadas;2;3;296
+297;DRE;Demonstração do Resultado;3.10;Resultado Líquido de Operações Descontinuadas;3.10 - Resultado Líquido de Operações Descontinuadas;2;3;297
+298;DRE;Demonstração do Resultado;3.10.01;Lucro/Prejuízo Líquido das Operações Descontinuadas;3.10.01 - Lucro/Prejuízo Líquido das Operações Descontinuadas;3;3.10;298
+299;DRE;Demonstração do Resultado;3.10.02;Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas;3.10.02 - Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas;3;3.10;299
+300;DRE;Demonstração do Resultado;3.11;Lucro/Prejuízo do Período;3.11 - Lucro/Prejuízo do Período;2;3;300
+301;DRE;Demonstração do Resultado;3.12;Resultado Líquido de Operações Descontinuadas;3.12 - Resultado Líquido de Operações Descontinuadas;2;3;301
+302;DRE;Demonstração do Resultado;3.12.01;Lucro/Prejuízo Líquido das Operações Descontinuadas;3.12.01 - Lucro/Prejuízo Líquido das Operações Descontinuadas;3;3.12;302
+303;DRE;Demonstração do Resultado;3.12.02;Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas;3.12.02 - Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas;3;3.12;303
+304;DRE;Demonstração do Resultado;3.13;Lucro/Prejuízo do Período;3.13 - Lucro/Prejuízo do Período;2;3;304
+305;DFC_MI;Fluxo de Caixa (Método Indireto);6.01;Caixa Líquido Atividades Operacionais;6.01 - Caixa Líquido Atividades Operacionais;2;6;305
+306;DFC_MI;Fluxo de Caixa (Método Indireto);6.01.01;Caixa Gerado nas Operações;6.01.01 - Caixa Gerado nas Operações;3;6.01;306
+307;DFC_MI;Fluxo de Caixa (Método Indireto);6.01.01.01;Lucro ou Prejuízo Líquido antes dos Tributos sobre o Lucro;6.01.01.01 - Lucro ou Prejuízo Líquido antes dos Tributos sobre o Lucro;4;6.01.01;307
+308;DFC_MI;Fluxo de Caixa (Método Indireto);6.01.01.02;Ajustes ao Lucro ou Prejuízo;6.01.01.02 - Ajustes ao Lucro ou Prejuízo;4;6.01.01;308
+309;DFC_MI;Fluxo de Caixa (Método Indireto);6.01.02;Variações nos Ativos e Passivos;6.01.02 - Variações nos Ativos e Passivos;3;6.01;309
+310;DFC_MI;Fluxo de Caixa (Método Indireto);6.01.03;Outros;6.01.03 - Outros;3;6.01;310
+311;DFC_MI;Fluxo de Caixa (Método Indireto);6.02;Caixa Líquido Atividades de Investimento;6.02 - Caixa Líquido Atividades de Investimento;2;6;311
+312;DFC_MI;Fluxo de Caixa (Método Indireto);6.03;Caixa Líquido Atividades de Financiamento;6.03 - Caixa Líquido Atividades de Financiamento;2;6;312
+313;DFC_MI;Fluxo de Caixa (Método Indireto);6.04;Variação Cambial s/ Caixa e Equivalentes;6.04 - Variação Cambial s/ Caixa e Equivalentes;2;6;313
+314;DFC_MI;Fluxo de Caixa (Método Indireto);6.05;Aumento (Redução) de Caixa e Equivalentes;6.05 - Aumento (Redução) de Caixa e Equivalentes;2;6;314
+315;DFC_MI;Fluxo de Caixa (Método Indireto);6.05.01;Saldo Inicial de Caixa e Equivalentes;6.05.01 - Saldo Inicial de Caixa e Equivalentes;3;6.05;315
+316;DFC_MI;Fluxo de Caixa (Método Indireto);6.05.02;Saldo Final de Caixa e Equivalentes;6.05.02 - Saldo Final de Caixa e Equivalentes;3;6.05;316

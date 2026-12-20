@@ -6,7 +6,7 @@ Projeto de análise de dados de ponta a ponta: **tratamento em Python (Google Co
 
 ## Dashboard – Visão Geral
 
-![Dashboard Geral](imagens/Visão_Executiva.png)
+![Dashboard Geral](Visão_Executiva.png)
 
 ## Rentabilidade e eficiência
 
